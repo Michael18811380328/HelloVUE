@@ -3,4 +3,3 @@ docs/.vuepress/dist
 .cache
 .DS_Store
 filebrowser.db
-dist
