@@ -31,5 +31,3 @@ module.exports = {
 ```
 
 全部配置：<https://cli.vuejs.org/zh/config/#pages>
-
-

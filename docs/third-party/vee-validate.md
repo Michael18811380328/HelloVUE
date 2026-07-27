@@ -1,6 +1,6 @@
 # vee-validate
 
-‌一个基于Vue的表单验证库，‌帮助开发者实现表单数据的验证功能。‌
+‌ 一个基于 Vue 的表单验证库，‌ 帮助开发者实现表单数据的验证功能。‌
 
 # vee-validate
 
@@ -26,21 +26,21 @@ Painless Vue forms
 
 ## Features
 
-* 🍞 Easy: Declarative validation that is familiar and easy to setup
+- 🍞 Easy: Declarative validation that is familiar and easy to setup
 
-* 🧘‍♀️ Flexible: Synchronous, Asynchronous, field-level or form-level validation
+- 🧘‍♀️ Flexible: Synchronous, Asynchronous, field-level or form-level validation
 
-* ⚡️ Fast: Build faster forms faster with intuitive API and small footprint
+- ⚡️ Fast: Build faster forms faster with intuitive API and small footprint
 
-* 🏏 Minimal: Only handles the complicated form concerns, gives you full control over everything else
+- 🏏 Minimal: Only handles the complicated form concerns, gives you full control over everything else
 
-* 😎 UI Agnostic: Works with native HTML elements or your favorite UI library components
+- 😎 UI Agnostic: Works with native HTML elements or your favorite UI library components
 
-* 🦾 Progressive: Works whether you use Vue.js as a progressive enhancement or in a complex setup
+- 🦾 Progressive: Works whether you use Vue.js as a progressive enhancement or in a complex setup
 
-* ✅ Built-in Rules: Companion lib with 25+ Rules that covers most needs in most web applications
+- ✅ Built-in Rules: Companion lib with 25+ Rules that covers most needs in most web applications
 
-* 🌐 i18n: 45+ locales for built-in rules contributed by developers from all over the world
+- 🌐 i18n: 45+ locales for built-in rules contributed by developers from all over the world
 
 ## Getting Started
 
@@ -118,7 +118,6 @@ documentation.
 
 Higher-order components can also be used to build forms. Register the Field
 and Form components and create a simple required validator:
-  
 
 ```
 <script setup>
@@ -156,14 +155,12 @@ Read the documentation and demos. [https://vee-validate.logaretm.com/v4](https:/
 
 ## Credits
 
-* Inspired by Laravel's validation syntax
+- Inspired by Laravel's validation syntax
 
-* v4 API Inspired by Formik's
+- v4 API Inspired by Formik's
 
-* Nested path types by react-hook-form
+- Nested path types by react-hook-form
 
-* Logo by Baianat
+- Logo by Baianat
 
 ​
-
-

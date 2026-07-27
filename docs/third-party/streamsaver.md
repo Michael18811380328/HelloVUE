@@ -8,7 +8,7 @@
 
 4K stars
 
-周下载量3万
+周下载量 3 万
 
 ```javascript
 <script src="https://cdn.jsdelivr.net/npm/web-streams-polyfill@2.0.2/dist/ponyfill.min.js"></script>
@@ -49,5 +49,3 @@
 ```
 
 ​
-
-

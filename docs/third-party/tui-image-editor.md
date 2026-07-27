@@ -10,12 +10,10 @@ Full-featured photo image editor using canvas. It is really easy, and it comes w
 
 [https://nhn.github.io/tui.image-editor/latest/ImageEditor](https://nhn.github.io/tui.image-editor/latest/ImageEditor "https://nhn.github.io/tui.image-editor/latest/ImageEditor")
 
-[https://blog.csdn.net/black\_cat7/article/details/120886794](https://blog.csdn.net/black_cat7/article/details/120886794 "https://blog.csdn.net/black_cat7/article/details/120886794")
+[https://blog.csdn.net/black_cat7/article/details/120886794](https://blog.csdn.net/black_cat7/article/details/120886794 "https://blog.csdn.net/black_cat7/article/details/120886794")
 
-* [toast-ui.image-editor](https://github.com/nhn/tui.image-editor/tree/master/apps/image-editor) - Plain JavaScript component implemented by [NHN Cloud](https://github.com/nhn).
+- [toast-ui.image-editor](https://github.com/nhn/tui.image-editor/tree/master/apps/image-editor) - Plain JavaScript component implemented by [NHN Cloud](https://github.com/nhn).
 
-* [toast-ui.vue-image-editor](https://github.com/nhn/tui.image-editor/tree/master/apps/vue-image-editor) - **Vue** wrapper component is powered by [NHN Cloud](https://github.com/nhn).
+- [toast-ui.vue-image-editor](https://github.com/nhn/tui.image-editor/tree/master/apps/vue-image-editor) - **Vue** wrapper component is powered by [NHN Cloud](https://github.com/nhn).
 
-* [toast-ui.react-image-editor](https://github.com/nhn/tui.image-editor/tree/master/apps/react-image-editor) - **React** wrapper component is powered by [NHN Cloud](https://github.com/nhn).
-
-
+- [toast-ui.react-image-editor](https://github.com/nhn/tui.image-editor/tree/master/apps/react-image-editor) - **React** wrapper component is powered by [NHN Cloud](https://github.com/nhn).

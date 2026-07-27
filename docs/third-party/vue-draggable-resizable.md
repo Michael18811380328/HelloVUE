@@ -1,6 +1,6 @@
 # vue-draggable-resizable
 
-这是一个Vue2的可拖动和可调整大小的元素组件，‌允许开发者创建可拖动和可调整大小的元素，‌适用于需要用户交互和界面自定义的场景
+这是一个 Vue2 的可拖动和可调整大小的元素组件，‌ 允许开发者创建可拖动和可调整大小的元素，‌ 适用于需要用户交互和界面自定义的场景
 
 ### version
 
@@ -27,43 +27,43 @@ v1 branch.
 
 ## Table of Contents
 
-* Features
+- Features
 
-* Live Playground
+- Live Playground
 
-* Install and basic usage
+- Install and basic usage
 
-  * Props
+  - Props
 
-  * Events
+  - Events
 
-  * Styling
+  - Styling
 
-* Contributing
+- Contributing
 
-* License
+- License
 
 ### Features
 
-* No dependencies
+- No dependencies
 
-* Use draggable, resizable or both
+- Use draggable, resizable or both
 
-* Define handles for resizing
+- Define handles for resizing
 
-* Restrict size and movement to parent element
+- Restrict size and movement to parent element
 
-* Snap element to custom grid
+- Snap element to custom grid
 
-* Restrict drag to vertical or horizontal axis
+- Restrict drag to vertical or horizontal axis
 
-* Maintain aspect ratio
+- Maintain aspect ratio
 
-* Touch enabled
+- Touch enabled
 
-* Use your own classes
+- Use your own classes
 
-* Provide your own markup for handles
+- Provide your own markup for handles
 
 Register the component globally
 
@@ -78,7 +78,7 @@ npm install --save vue-draggable-resizable
 ​    import { createApp } from 'vue'
 ​    import VueDraggableResizable from 'vue-draggable-resizable'
 ​    import App from './App.vue'
-​    
+​
 ​    createApp(App)
 ​      .component("vue-draggable-resizable", VueDraggableResizable)
 ​      .mount('#app')
@@ -108,5 +108,3 @@ separately in your \`App.vue\`:
 ​
 
 ​
-
-

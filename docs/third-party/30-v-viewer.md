@@ -1,6 +1,6 @@
 # v-viewer
 
-‌用于图片查看器，‌提供图片的缩放、‌旋转等操作，‌适用于需要展示大量图片或进行图片编辑的应用
+‌ 用于图片查看器，‌ 提供图片的缩放、‌ 旋转等操作，‌ 适用于需要展示大量图片或进行图片编辑的应用
 
 # v-viewer
 
@@ -31,21 +31,21 @@ based on viewer.js
 
 ## Quick Example
 
-* directive
+- directive
 
-* component
+- component
 
-* api
+- api
 
-* thumbnail & source
+- thumbnail & source
 
-* viewer callback
+- viewer callback
 
-* custom toolbar
+- custom toolbar
 
-* filter images
+- filter images
 
-* change images
+- change images
 
 中文文档：[https://mirari.cc/posts/vue3-viewer](https://mirari.cc/posts/vue3-viewer "https://mirari.cc/posts/vue3-viewer")
 
@@ -67,8 +67,6 @@ The component, directive and api will be installed together in the global.
 Two different API styles are both supported: Options API and Composition
 API.
 
-
-
 ```
 import { createApp } from 'vue'
 import App from './App.vue'
@@ -78,8 +76,6 @@ const app = createApp(App)
 app.use(VueViewer)
 app.mount('#app')
 ```
-
-
 
 ```
 <template>
@@ -138,8 +134,6 @@ app.mount('#app')
 
 #### Browser
 
-
-
 ```
 <link href="//unpkg.com/viewerjs/dist/viewer.css" rel="stylesheet">
 <script src="//unpkg.com/vue"></script>
@@ -152,15 +146,11 @@ app.mount('#app')
 
 #### CommonJS
 
-
-
 ```
 var VueViewer = require('VueViewer')
 ```
 
 #### AMD
-
-
 
 ```
 require(['VueViewer'], function (VueViewer) {});
@@ -175,8 +165,6 @@ You can set the options like this: v-viewer="{inline: true}"
 
 Get the element by selector and then use el.\$viewer to get the viewer
 instance if you need.
-
-
 
 ```
 <template>
@@ -243,8 +231,6 @@ The viewer instance will be created only once after the directive binded.
 If you're sure the images inside this element won't change again, use it to
 avoid unnecessary re-render.
 
-
-
 ```
 <div class="images" v-viewer.static="{inline: true}">
   <img v-for="src in images" :src="src" :key="src">
@@ -258,8 +244,6 @@ images changed (added, removed or sorted) by default.
 
 If you encounter any display problems, try rebuilding instead of updating.
 
-
-
 ```
 <div class="images" v-viewer.rebuild="{inline: true}">
   <img v-for="src in images" :src="src" :key="src">
@@ -269,8 +253,6 @@ If you encounter any display problems, try rebuilding instead of updating.
 ### Usage of component
 
 You can simply import the component and register it locally too.
-
-
 
 ```
 <template>
@@ -339,11 +321,11 @@ You can simply import the component and register it locally too.
 
 ##### images
 
-* Type: Array
+- Type: Array
 
 ##### trigger
 
-* Type: Object
+- Type: Object
 
 You can replace images with trigger, to accept any type of prop. when the
 trigger changes, the component will re-render the viewer.
@@ -356,16 +338,14 @@ trigger changes, the component will re-render the viewer.
 
 ##### rebuild
 
-* Type: Boolean
+- Type: Boolean
 
-* Default: false
+- Default: false
 
 The viewer instance will be updated by update method when the source images
 changed (added, removed or sorted) by default.
 
 If you encounter any display problems, try rebuilding instead of updating.
-
-
 
 ```
 <viewer
@@ -387,7 +367,7 @@ If you encounter any display problems, try rebuilding instead of updating.
 
 ##### inited
 
-* viewer: Viewer
+- viewer: Viewer
 
 Listen for the inited event to get the viewer instance, or use
 this.refs.xxx.\$viewer.
@@ -400,8 +380,6 @@ You can call the function: this.\$viewerApi({options: {}, images: \[]}) to
 show gallery without rendering the img elements yourself.
 
 The function returns the current viewer instance.
-
-
 
 ```
 <template>
@@ -494,7 +472,3 @@ const previewImgObject = () => {
 ```
 
 ​
-
-          
-
-

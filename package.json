@@ -6,8 +6,7 @@
   "scripts": {
     "lint": "prettier --check --write .",
     "dev": "vuepress dev docs",
-    "build": "vuepress build docs",
-    "move": "npm run build && rm -rf ../Michael18811380328.github.io/site/vue && cp -r ./docs/.vuepress/dist ../Michael18811380328.github.io/site/vue"
+    "build": "vuepress build docs"
   },
   "repository": {
     "type": "git",

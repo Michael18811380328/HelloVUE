@@ -11,9 +11,9 @@ Element，一套为开发者、设计师和产品经理准备的基于 Vue 2.0 �
 按需引入
 
 ```javascript
-import Vue from 'vue';
-import { Button, Select } from 'element-ui';
-import App from './App.vue';
+import Vue from "vue";
+import { Button, Select } from "element-ui";
+import App from "./App.vue";
 
 Vue.component(Button.name, Button);
 Vue.component(Select.name, Select);
@@ -24,15 +24,15 @@ Vue.component(Select.name, Select);
  */
 
 new Vue({
-  el: '#app',
-  render: h => h(App)
+  el: "#app",
+  render: (h) => h(App),
 });
 ```
 
 完整引入，包括下面常用组件
 
 ```javascript
-import Vue from 'vue';
+import Vue from "vue";
 import {
   Pagination,
   Dialog,
@@ -110,8 +110,8 @@ import {
   Loading,
   MessageBox,
   Message,
-  Notification
-} from 'element-ui';
+  Notification,
+} from "element-ui";
 
 Vue.use(Pagination);
 Vue.use(Dialog);
@@ -229,58 +229,58 @@ MorJS
 
 ## Links
 
-* Homepage and documentation
+- Homepage and documentation
 
-  * International users
+  - International users
 
-  * Chinese users
+  - Chinese users
 
-  * Spanish users
+  - Spanish users
 
-  * French users
+  - French users
 
-* awesome-element
+- awesome-element
 
-* FAQ
+- FAQ
 
-* Vue.js 3.0 migration
+- Vue.js 3.0 migration
 
-* Customize theme
+- Customize theme
 
-* Preview and generate theme online
+- Preview and generate theme online
 
-* Element for React
+- Element for React
 
-* Element for Angular
+- Element for Angular
 
-* Atom helper
+- Atom helper
 
-* Visual Studio Code helper
+- Visual Studio Code helper
 
-* Starter kit
+- Starter kit
 
-  * element-starter
+  - element-starter
 
-  * element-in-laravel-starter
+  - element-in-laravel-starter
 
-* Design resources
+- Design resources
 
-* Gitter
+- Gitter
 
-  * International users
+  - International users
 
-  * Chinese users
+  - Chinese users
 
 ## Install
 
 ​ npm install element-ui -S
 
-## Quick Start​   
+## Quick Start​
 
 ```javascript
 ​    import Vue from 'vue'
 ​    import Element from 'element-ui'
-​    
+​
 ​    Vue.use(Element)
 
 // or
@@ -299,5 +299,3 @@ For more information, please refer to QuickStart in our documentation.
 [https://element.eleme.io/#/en-US/component/quickstart](https://element.eleme.io/#/en-US/component/quickstart "https://element.eleme.io/#/en-US/component/quickstart")
 
 ​
-
-

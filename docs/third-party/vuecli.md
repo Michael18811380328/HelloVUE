@@ -32,5 +32,3 @@ npm run build
 配置文件说明，例如如何多入口文件等
 
 [https://cli.vuejs.org/zh/config/#pages](https://cli.vuejs.org/zh/config/#pages "https://cli.vuejs.org/zh/config/#pages")
-
-

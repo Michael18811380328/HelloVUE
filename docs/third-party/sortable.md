@@ -1,6 +1,6 @@
 # sortable
 
-这是一个List列表拖拽组件，‌用于实现列表项的拖拽排序功能，‌适用于需要用户对列表内容进行灵活操作的应用。
+这是一个 List 列表拖拽组件，‌ 用于实现列表项的拖拽排序功能，‌ 适用于需要用户对列表内容进行灵活操作的应用。
 
 # sortable
 
@@ -26,8 +26,6 @@ github.com/dominictarr/sortable
 
 Create a list that is can be sorted by dragging ui elements.
 
-  
-
 ```
 var Sortable = require('./')
 
@@ -50,8 +48,6 @@ var emitter = Sortable(array, function template (s) {
 emitter.on('change', console.log.bind(console))
 ```
 
-   
-
 Change events is the new state of the array, and the splices that changed the
 array.
 
@@ -62,7 +58,7 @@ HTMLElement
 
 ## known issues:
 
-Dragging goes funny when zoomed on Chrome Android. Be sure to use viewport:   
+Dragging goes funny when zoomed on Chrome Android. Be sure to use viewport:
 
 ```
 <meta name="viewport"
@@ -75,8 +71,4 @@ To disable zoom.
 
 ​
 
-          
-
 ​
-
-

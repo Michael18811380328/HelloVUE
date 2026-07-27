@@ -32,9 +32,9 @@ element-plus.org/
 
 Element Plus - A Vue.js 3 UI library
 
-* 💪 Vue 3 Composition API
+- 💪 Vue 3 Composition API
 
-* 🔥 Written in TypeScript
+- 🔥 Written in TypeScript
 
 ## Getting Started
 
@@ -43,7 +43,7 @@ better you should keep reading. For developers that uses Element Plus to
 develop your website you should go ahead visit Getting
 Started.
 
-* 中国大陆加速镜像站点
+- 中国大陆加速镜像站点
 
 ## Breaking change list
 
@@ -66,38 +66,34 @@ tool here.
 We have tested this on Vue Element Admin. You can find the transpiled code
 here.
 
-Element Plus 于 2020年9月发布第一个 Beta 版本，2022年2月发布第一个稳定版本 v2.0.0，目前基主要由社区开发者在维护。
+Element Plus 于 2020 年 9 月发布第一个 Beta 版本，2022 年 2 月发布第一个稳定版本 v2.0.0，目前基主要由社区开发者在维护。
 
 以下是截止到 2023.12.9 的数据情况：
 
-| 指标      | 数值                      |
-| ------- | ----------------------- |
-| Star    | 22k                     |
+| 指标       | 数值                    |
+| ---------- | ----------------------- |
+| Star       | 22k                     |
 | NPM 周下载 | 155,168                 |
-| Issue   | 1251(Open)+4682(Closed) |
-| PR      | 397+6027                |
+| Issue      | 1251(Open)+4682(Closed) |
+| PR         | 397+6027                |
 | 贡献者     | 540                     |
 | 组件数     | 70                      |
 
-
-
 https://element-plus.org/zh-CN/component/
-
-
 
 完整引入
 
 ```javascript
 // main.ts
-import { createApp } from 'vue'
-import ElementPlus from 'element-plus'
-import 'element-plus/dist/index.css'
-import App from './App.vue'
+import { createApp } from "vue";
+import ElementPlus from "element-plus";
+import "element-plus/dist/index.css";
+import App from "./App.vue";
 
-const app = createApp(App)
+const app = createApp(App);
 
-app.use(ElementPlus)
-app.mount('#app')
+app.use(ElementPlus);
+app.mount("#app");
 ```
 
 例如按钮组件使用
@@ -142,15 +138,13 @@ app.mount('#app')
 </template>
 
 <script lang="ts" setup>
-import {
-  Check,
-  Delete,
-  Edit,
-  Message,
-  Search,
-  Star,
-} from '@element-plus/icons-vue'
+  import {
+    Check,
+    Delete,
+    Edit,
+    Message,
+    Search,
+    Star,
+  } from "@element-plus/icons-vue";
 </script>
 ```
-
-

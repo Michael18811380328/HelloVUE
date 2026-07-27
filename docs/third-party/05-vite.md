@@ -14,7 +14,7 @@ Vite 是 Vue 开发工具，[https://cn.vitejs.dev/](https://cn.vitejs.dev/ "htt
 
 通用的插件在开发和构建之间共享 Rollup-superset 插件接口。
 
-完全类型化的API灵活的 API 和完整的 TypeScript 类型。
+完全类型化的 API 灵活的 API 和完整的 TypeScript 类型。
 
 ## 使用
 
@@ -40,25 +40,25 @@ vitejs.dev
 
 > Next Generation Frontend Tooling
 
-* 💡 Instant Server Start
+- 💡 Instant Server Start
 
-* ⚡️ Lightning Fast HMR
+- ⚡️ Lightning Fast HMR
 
-* 🛠️ Rich Features
+- 🛠️ Rich Features
 
-* 📦 Optimized Build
+- 📦 Optimized Build
 
-* 🔩 Universal Plugin Interface
+- 🔩 Universal Plugin Interface
 
-* 🔑 Fully Typed APIs
+- 🔑 Fully Typed APIs
 
 Vite (French word for "fast", pronounced /vit/) is a new breed of frontend
 build tool that significantly improves the frontend development experience. It
 consists of two major parts:
 
-* A dev server that serves your source files over native ES modules, with rich built-in features and astonishingly fast Hot Module Replacement (HMR).
+- A dev server that serves your source files over native ES modules, with rich built-in features and astonishingly fast Hot Module Replacement (HMR).
 
-* A build command that bundles your code with Rollup, pre-configured to output highly optimized static assets for production.
+- A build command that bundles your code with Rollup, pre-configured to output highly optimized static assets for production.
 
 In addition, Vite is highly extensible via its Plugin
 API and JavaScript

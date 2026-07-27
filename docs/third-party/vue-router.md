@@ -7,5 +7,3 @@
 🚦 The official router for Vue 2
 
 19k stars
-
-

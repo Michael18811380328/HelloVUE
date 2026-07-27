@@ -21,7 +21,7 @@ wanglin2/mind-map 是一个功能强大的 Web 思维导图。它提供了一个
 
 #### 案例
 
-在线思维导图Mac 客户端Windows 客户端Linux 客户端
+在线思维导图 Mac 客户端 Windows 客户端 Linux 客户端
 
 #### 客观评测或分析
 
@@ -33,7 +33,7 @@ wanglin2/mind-map 因其强大的功能、可定制性和易用性而受到广�
 
 1. 安装 npm 包：npm install simple-mind-map
 
-2. 在您的 HTML 中包含脚本：\<script src="node\_modules/simple-mind-map/dist/index.js">\</script>
+2. 在您的 HTML 中包含脚本：\<script src="node_modules/simple-mind-map/dist/index.js">\</script>
 
 3. 创建一个 div 元素作为思维导图容器
 
@@ -62,5 +62,3 @@ const mindMap = new MindMap({
 ```
 
 ​
-
-

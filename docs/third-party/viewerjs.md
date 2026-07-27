@@ -1,6 +1,6 @@
 # viewerjs
 
-‌用于图片查看器，‌提供图片的缩放、‌旋转等操作，‌适用于需要展示大量图片或进行图片编辑的应用
+‌ 用于图片查看器，‌ 提供图片的缩放、‌ 旋转等操作，‌ 适用于需要展示大量图片或进行图片编辑的应用
 
 # viewerjs
 
@@ -28,63 +28,61 @@ fengyuanchen.github.io/viewerjs
 
 > JavaScript image viewer.
 
-* Website
+- Website
 
-* jquery-viewer - A jQuery plugin wrapper for Viewer.js.
+- jquery-viewer - A jQuery plugin wrapper for Viewer.js.
 
 ## Table of contents
 
-* Features
+- Features
 
-* Main
+- Main
 
-* Getting started
+- Getting started
 
-* Keyboard support
+- Keyboard support
 
-* Options
+- Options
 
-* Methods
+- Methods
 
-* Events
+- Events
 
-* No conflict
+- No conflict
 
-* Browser support
+- Browser support
 
-* Contributing
+- Contributing
 
-* Versioning
+- Versioning
 
-* License
+- License
 
 ## Features
 
-* Supports 53 options
+- Supports 53 options
 
-* Supports 23 methods
+- Supports 23 methods
 
-* Supports 17 events
+- Supports 17 events
 
-* Supports modal and inline modes
+- Supports modal and inline modes
 
-* Supports touch
+- Supports touch
 
-* Supports move
+- Supports move
 
-* Supports zoom
+- Supports zoom
 
-* Supports rotation
+- Supports rotation
 
-* Supports scale (flip)
+- Supports scale (flip)
 
-* Supports keyboard
+- Supports keyboard
 
-* Cross-browser support
+- Cross-browser support
 
 ## Main files
-
-
 
 ```
 dist/
@@ -100,15 +98,11 @@ dist/
 
 ### Installation
 
-
-
 ```
 npm install viewerjs
 ```
 
 In browser:
-
-
 
 ```
 <link  href="/path/to/viewer.css" rel="stylesheet">
@@ -127,46 +121,42 @@ here.
 new Viewer(element[, options])
 ```
 
-* element
+- element
 
-  * Type: HTMLElement
+  - Type: HTMLElement
 
-  * The target image or container of images for viewing.
+  - The target image or container of images for viewing.
 
-* options (optional)
+- options (optional)
 
-  * Type: Object
+  - Type: Object
 
-  * The options for viewing. Check out the available options.
+  - The options for viewing. Check out the available options.
 
 #### Example
-
-
 
 ```html
 <!-- a block container is required -->
 <div>
-  <img id="image" src="picture.jpg" alt="Picture">
+  <img id="image" src="picture.jpg" alt="Picture" />
 </div>
 
 <div>
   <ul id="images">
-    <li><img src="picture-1.jpg" alt="Picture 1"></li>
-    <li><img src="picture-2.jpg" alt="Picture 2"></li>
-    <li><img src="picture-3.jpg" alt="Picture 3"></li>
+    <li><img src="picture-1.jpg" alt="Picture 1" /></li>
+    <li><img src="picture-2.jpg" alt="Picture 2" /></li>
+    <li><img src="picture-3.jpg" alt="Picture 3" /></li>
   </ul>
 </div>
 ```
 
-
-
 ```javascript
 // You should import the CSS file.
 // import 'viewerjs/dist/viewer.css';
-import Viewer from 'viewerjs';
+import Viewer from "viewerjs";
 
 // View an image.
-const viewer = new Viewer(document.getElementById('image'), {
+const viewer = new Viewer(document.getElementById("image"), {
   inline: true,
   viewed() {
     viewer.zoomTo(1);
@@ -176,10 +166,8 @@ const viewer = new Viewer(document.getElementById('image'), {
 
 // View a list of images.
 // Note: All images within the container will be found by calling `element.querySelectorAll('img')`.
-const gallery = new Viewer(document.getElementById('images'));
-// Then, show one image by click it, or call `gallery.show()`.            
+const gallery = new Viewer(document.getElementById("images"));
+// Then, show one image by click it, or call `gallery.show()`.
 ```
 
 ​
-
-

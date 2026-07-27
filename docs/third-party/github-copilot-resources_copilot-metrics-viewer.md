@@ -23,7 +23,7 @@ This application displays a set of charts with various metrics related to GitHub
 
 #### 仓库描述
 
-要启用该工具，需要在 .env 文件中配置环境变量。将 VUE\_APP\_SCOPE 设置为「enterprise」或「organization」，并提供适当的令牌和帐户信息。
+要启用该工具，需要在 .env 文件中配置环境变量。将 VUE_APP_SCOPE 设置为「enterprise」或「organization」，并提供适当的令牌和帐户信息。
 
 #### 案例
 
@@ -42,5 +42,3 @@ This application displays a set of charts with various metrics related to GitHub
 GitHub Copilot Metrics Viewer 是一款宝贵的工具，可帮助组织掌握 Copilot 对其开发实践的影响。通过可视化关键指标，该工具使组织能够做出明智的决策并实现 Copilot 的最大潜力。
 
 ​
-
-

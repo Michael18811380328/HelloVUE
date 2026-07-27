@@ -7,5 +7,3 @@ A curated list of awesome things related to Vue.js
 [https://github.com/vuejs/awesome-vue](https://github.com/vuejs/awesome-vue "https://github.com/vuejs/awesome-vue")
 
 这里列举了很多实用 VUE 的项目，或者其他工具项目等
-
-

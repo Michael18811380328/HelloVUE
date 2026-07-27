@@ -5,5 +5,3 @@
 [https://github.com/vuejs/router](https://github.com/vuejs/router "https://github.com/vuejs/router")
 
 适合新版本 vue
-
-
