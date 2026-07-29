@@ -2,7 +2,7 @@ name: Deploy Static HTML to Pages
 
 on:
   push:
-    branches: [build]
+    branches: [ build ]
   workflow_dispatch:
 
 permissions:
